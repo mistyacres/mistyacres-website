@@ -14,5 +14,9 @@ export default defineConfig({
     metadataFile: 'src/fileMetadata.js'
   })
   ],
-  usePolling: true,
+  server: {
+    watch: {
+      usePolling: true,
+    },
+  },
 });
